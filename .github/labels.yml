@@ -1,0 +1,96 @@
+# Label scheme for NobleOne-Telematics
+#
+# This file documents the label set used in this repository. Labels are created
+# on GitHub via `gh label create` (see scripts/create-labels.sh) and used by the
+# issue templates in this directory.
+#
+# Three axes per issue: type, area, source, priority, status.
+
+# --- Type ---
+- name: "type:bug"
+  color: "d73a4a"
+  description: "Something is not working as expected"
+
+- name: "type:feature"
+  color: "a2eeef"
+  description: "New capability or improvement"
+
+- name: "type:observation"
+  color: "fef2c0"
+  description: "Field observation, not yet classified"
+
+# --- Functional area (the 5 categories from the original tracking list) ---
+- name: "area:vehicle-hardware"
+  color: "5319e7"
+  description: "Truck-side hardware and firmware"
+
+- name: "area:telematics-system"
+  color: "5319e7"
+  description: "Telematics platform / OEM box behavior"
+
+- name: "area:system-integration"
+  color: "5319e7"
+  description: "How telematics integrates with other systems"
+
+- name: "area:data-access"
+  color: "5319e7"
+  description: "Data access, openness, and APIs"
+
+- name: "area:compliance-security"
+  color: "5319e7"
+  description: "Regulatory compliance and security posture"
+
+# --- Source of the report ---
+- name: "source:dealer"
+  color: "c5def5"
+  description: "Reported by a dealer"
+
+- name: "source:driver"
+  color: "c5def5"
+  description: "Reported by a driver"
+
+- name: "source:qa"
+  color: "c5def5"
+  description: "Reported by QA / internal review"
+
+- name: "source:field"
+  color: "c5def5"
+  description: "Field report"
+
+- name: "source:telemetry"
+  color: "c5def5"
+  description: "Surfaced by telemetry / monitoring"
+
+# --- Priority ---
+- name: "priority:critical"
+  color: "b60205"
+  description: "Production-blocking or safety-relevant"
+
+- name: "priority:high"
+  color: "d93f0b"
+  description: "Significant impact, fix promptly"
+
+- name: "priority:medium"
+  color: "fbca04"
+  description: "Standard priority"
+
+- name: "priority:low"
+  color: "0e8a16"
+  description: "Nice to have"
+
+# --- Status ---
+- name: "status:triage"
+  color: "ededed"
+  description: "Awaiting triage"
+
+- name: "status:in-progress"
+  color: "0075ca"
+  description: "Being worked on"
+
+- name: "status:blocked"
+  color: "e99695"
+  description: "Blocked on external input or decision"
+
+- name: "status:wontfix"
+  color: "ffffff"
+  description: "Will not be addressed"

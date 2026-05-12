@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NobleOne Telematics documentation
+    url: https://github.com/netglass-io/NobleOne-Telematics
+    about: Browse the repository for setup and reference materials.

@@ -1,0 +1,57 @@
+name: Field Observation
+description: A report from the field that is not cleanly a bug or a feature request.
+title: "[Observation]: "
+labels: ["type:observation", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for observations that need to be captured even if you are not yet sure whether they represent a bug, a feature, or context for future decisions.
+
+  - type: textarea
+    id: observation
+    attributes:
+      label: What did you observe?
+      description: Describe what was seen, heard, or measured.
+    validations:
+      required: true
+
+  - type: textarea
+    id: significance
+    attributes:
+      label: Why does this matter?
+      description: Why is this worth tracking? Who is affected?
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: Source of the observation
+      options:
+        - Dealer
+        - Driver
+        - QA / Internal review
+        - Field report
+        - Telemetry alert
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Functional area
+      options:
+        - Vehicle Hardware
+        - Telematics System / OEM
+        - System Integration
+        - Data Access & Openness
+        - Compliance & Security
+        - Other / Unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Photos, recordings, related issues, anything else useful.
